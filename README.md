@@ -28,8 +28,8 @@
 
 ### 📥 Download 9Chart v1.0
 Get the latest builds from **[Releases](../../releases)**:
-* `9Chart_v1.0_Setup.zip` — Standard Windows 10/11 (x64) build.
-* `9Chart_v1.0_Portable.zip` — Portable build (no installation required).
+* `9Chart_v1.0_by_allexnine_Win64.zip` — Standard Windows 10/11 (x64) build.
+* `9Chart_v1.0_by_allexnine_Win64_Portable.zip` — Portable build (no installation required).
 
 ### 🔐 A Few Words About Security
 Since the application is distributed as a standalone executable from an independent developer, questions about security are completely natural — especially when connecting broker API tokens:
@@ -72,8 +72,8 @@ Since the application is distributed as a standalone executable from an independ
 
 ### 📥 Скачать 9Chart v1.0
 Актуальные сборки доступны в разделе **[Releases](../../releases)**:
-* `9Chart_v1.0_Setup.zip` — стандартная версия для Windows 10/11 (x64).
-* `9Chart_v1.0_Portable.zip` — портативная версия (не требует установки).
+* `9Chart_v1.0_by_allexnine_Win64.zip` — стандартная версия для Windows 10/11 (x64).
+* `9Chart_v1.0_by_allexnine_Win64_Portable.zip` — портативная версия (не требует установки).
 
 ### 🔐 Несколько слов о безопасности
 Поскольку программа распространяется в виде обычного исполняемого файла от независимого разработчика, у многих закономерно возникнет вопрос безопасности — особенно когда речь идёт о подключении API-токенов брокеров. Расскажу детально:
